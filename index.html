@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <meta name="description" content="自己紹介用ポートフォリオサイト">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-glow glow-1" aria-hidden="true"></div>
+  <div class="bg-glow glow-2" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <nav class="nav container">
+      <a class="logo" href="#top">Portfolio</a>
+      <button class="menu-btn" aria-label="メニューを開閉" aria-expanded="false">Menu</button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#career">Career</a></li>
+        <li><a href="#works">Works</a></li>
+        <li><a href="#sns">SNS</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="eyebrow">Creative Portfolio 2026</p>
+        <h1>山田 太郎</h1>
+        <p class="lead">
+          デザインと実装を行き来しながら、体験として気持ちいいWebサイトを作っています。<br>
+          見た瞬間に伝わる世界観と、触ってわかる使いやすさを両立させるのが得意です。
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#works">制作実績を見る</a>
+          <a class="btn ghost" href="#contact">相談してみる</a>
+        </div>
+        <ul class="hero-tags">
+          <li>UI Design</li>
+          <li>Frontend</li>
+          <li>Motion</li>
+        </ul>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=800&q=80" alt="作業風景のイメージ">
+      </div>
+    </section>
+
+    <section class="section container reveal" id="about">
+      <h2>About</h2>
+      <p>
+        はじめまして。プロフィールをご覧いただきありがとうございます。<br>
+        デザインとコーディングの両方を学びながら、ポートフォリオ制作や模写コーディングに取り組んでいます。<br>
+        将来はユーザーの課題を解決できるフロントエンドエンジニアを目指しています。
+      </p>
+    </section>
+
+    <section class="section container reveal" id="skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <article class="card">
+          <h3>HTML5</h3>
+          <p>セマンティックなマークアップとアクセシビリティを意識した実装。</p>
+        </article>
+        <article class="card">
+          <h3>CSS3</h3>
+          <p>レスポンシブ対応、Flexbox / Grid、アニメーションの実装。</p>
+        </article>
+        <article class="card">
+          <h3>JavaScript</h3>
+          <p>DOM操作、簡単なバリデーション、動きのあるUIの作成。</p>
+        </article>
+        <article class="card">
+          <h3>Tools</h3>
+          <p>Git/GitHub、Figma、VS Codeを使った開発フローに対応。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container reveal" id="career">
+      <h2>Career</h2>
+      <div class="timeline">
+        <article class="timeline-item">
+          <p class="timeline-year">2023</p>
+          <div>
+            <h3>Web制作学習を開始</h3>
+            <p>HTML/CSSの基礎を習得し、模写コーディングでレイアウト構築力を強化。</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <p class="timeline-year">2024</p>
+          <div>
+            <h3>JavaScriptによる動的実装へ拡張</h3>
+            <p>フォームUIやインタラクションを取り入れた小規模サイト制作を継続。</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <p class="timeline-year">2025</p>
+          <div>
+            <h3>案件を想定したポートフォリオ制作</h3>
+            <p>構成設計からデザイン、実装まで一貫して作る個人プロジェクトに注力。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container reveal" id="works">
+      <h2>Works</h2>
+      <div class="works-grid">
+        <article class="work-card">
+          <h3>架空カフェサイト</h3>
+          <p>店舗紹介、メニュー、アクセス情報を掲載したLPを制作。</p>
+        </article>
+        <article class="work-card">
+          <h3>タスク管理アプリ</h3>
+          <p>JavaScriptでCRUD機能を実装したシンプルなTODOアプリ。</p>
+        </article>
+        <article class="work-card">
+          <h3>自己紹介ポートフォリオ</h3>
+          <p>現在ご覧のサイト。構成設計から実装まで一貫して制作。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container reveal" id="sns">
+      <h2>SNS</h2>
+      <div class="sns-grid">
+        <a class="sns-card" href="#" target="_blank" rel="noopener noreferrer">
+          <h3>GitHub</h3>
+          <p>コード・学習ログを公開しています。</p>
+        </a>
+        <a class="sns-card" href="#" target="_blank" rel="noopener noreferrer">
+          <h3>X (Twitter)</h3>
+          <p>制作過程や学習記録を発信しています。</p>
+        </a>
+        <a class="sns-card" href="#" target="_blank" rel="noopener noreferrer">
+          <h3>Instagram</h3>
+          <p>デザインの参考収集とアウトプットを掲載しています。</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section container reveal" id="contact">
+      <h2>Contact</h2>
+      <form class="contact-form" id="contactForm" novalidate>
+        <label for="name">お名前</label>
+        <input id="name" name="name" type="text" placeholder="山田 太郎">
+
+        <label for="email">メールアドレス</label>
+        <input id="email" name="email" type="email" placeholder="example@mail.com">
+
+        <label for="message">メッセージ</label>
+        <textarea id="message" name="message" rows="5" placeholder="お問い合わせ内容をご記入ください"></textarea>
+
+        <button type="submit" class="btn">送信する</button>
+        <p class="form-message" id="formMessage" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Taro Yamada. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
